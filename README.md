@@ -1,6 +1,6 @@
 # 🪐 Omnipkg
 
-> An ultra-sleek, interactive CLI package manager and dashboard for Pop!_OS and Debian-based Linux systems. Manage Apt, Snap, Flatpak, NPM, and PIP packages in a beautiful, unified grid.
+> An ultra-sleek, interactive CLI package manager and dashboard for Debian-based Linux systems. Manage Apt, Snap, Flatpak, NPM, and PIP packages in a beautiful, unified grid.
 
 <p align="center">
   <img src="icon.png" width="150" alt="Omnipkg Logo" style="border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.5);" />
